@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fast Cash</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<video src="pjbg.mp4" id="bg-video" autoplay muted loop></video>
+
+<!-- Navigation Bar -->
+     <header>
+        <div class="logo">
+            <img src="bank.png" alt="Bank Logo">
+            <h1>Bennett Indian ATM</h1>
+        </div>
+        <nav>
+            
+                
+                    <a href="#helpdesk" class="helpdesk-btn">
+                        <i class="fa-solid fa-circle-question"></i> Helpdesk
+                    </a>
+                
+            
+        </nav>
+    </header>
+    
+<section class="bank-menu-container">
+    <div class="bank-menu-box">
+        <h2>Fast Cash</h2>
+
+        <form method="POST" action="/atm/fast">
+            <button class="btn" name="amt" value="500">₹500</button>
+            <button class="btn" name="amt" value="1000">₹1000</button>
+            <button class="btn" name="amt" value="2000">₹2000</button>
+        </form>
+
+        <a href="atm_menu.html" class="btn secondary">Back</a>
+    </div>
+</section>
+
+</body>
+</html>

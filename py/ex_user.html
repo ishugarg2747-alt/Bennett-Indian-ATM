@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Existing User</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="bank.png" alt="Bank Logo">
+        <h1>Bennett Indian ATM</h1>
+    </div>
+    <nav>
+        
+             
+                <a href="#helpdesk" class="helpdesk-btn">
+                    <i class="fa-solid fa-circle-question"></i> Helpdesk
+                </a>
+            
+        
+    </nav>
+</header>
+
+<video src="pjbg.mp4" id="bg-video" autoplay muted loop></video>
+
+<section class="form-container">
+    <div class="form-box">
+        <h2>Existing User Login</h2>
+
+        <form id="existingUserForm" onsubmit="showSuccess(event)">
+            <label>Account Number / Card Number</label>
+            <input type="text" placeholder="Enter account or card no." required>
+
+            <button type="submit" class="btn">Search</button>
+        </form>
+
+        <a href="bank.html" class="btn secondary">Back</a>
+    </div>
+</section>
+
+<!-- Success Popup -->
+<div id="successPopup">
+    <div class="popup-box">
+        <h2>Account Found</h2>
+        <p>The account/card number exists.</p>
+        <a href="bank.html" class="btn">Go Back</a>
+    </div>
+</div>
+
+<script>
+    function showSuccess(e){
+        e.preventDefat();
+        document.getElementById("successPopup").style.display = "flex";
+    }
+</script>
+
+</body>
+</html>
